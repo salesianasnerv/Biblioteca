@@ -373,6 +373,74 @@
   .cartel a:focus-visible { outline: 2px solid currentColor; outline-offset: 2px; }
   .cartel svg { width: 13px; height: 13px; fill: none; stroke: currentColor; stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; }
   .cartel .sep { opacity: .6; }
+  /* ───── Retos y tablón de anuncios ───── */
+  .hoy { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); gap: 14px; margin-bottom: 24px; }
+  .hoy.uno { grid-template-columns: 1fr; }
+  .hoy .tarjeta { margin: 0; }
+  .hoy-reto { display: flex; padding: 0; overflow: hidden; cursor: pointer; font: inherit; color: inherit; text-align: left; width: 100%; }
+  .hoy-reto:hover, .hoy-tab:hover { border-color: var(--azul); }
+  .hoy-reto .foto { flex: 0 0 44%; min-height: 200px; position: relative; background: var(--primario-claro); }
+  .hoy-reto .foto img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+  .hoy-reto .c { padding: 16px 18px; flex: 1; display: flex; flex-direction: column; min-width: 0; }
+  .hoy-reto h3 { margin: 8px 0 2px; font-size: 20px; color: var(--azul); }
+  .hoy-reto p { margin: 6px 0 10px; font-size: 14px; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+  .enl { margin-top: auto; color: var(--azul); font-weight: 600; font-size: 14px; }
+  .hoy-tab { display: flex; flex-direction: column; cursor: pointer; }
+  .tit-tab { display: flex; align-items: center; gap: 8px; font-weight: 700; color: #d35a15; font-size: 13px; text-transform: uppercase; letter-spacing: .4px; }
+  .tit-tab svg { width: 17px; height: 17px; }
+  .hoy-tab ul { list-style: none; padding: 0; margin: 8px 0 10px; }
+  .hoy-tab li { padding: 9px 0; border-bottom: 1px solid var(--linea); }
+  .hoy-tab li:last-child { border-bottom: 0; }
+  .hoy-tab li b { display: block; font-size: 15px; }
+  .hoy-tab li .fch { display: block; font-size: 12.5px; color: var(--suave); }
+  .pin { color: #d35a15; font-size: 11.5px; font-weight: 700; margin-left: 6px; letter-spacing: .3px; }
+  .etq-nuevo { display: inline-block; background: #6b7200; color: #fff; font-size: 11px; font-weight: 700; border-radius: 99px; padding: 1px 7px; margin-left: 6px; vertical-align: 2px; }
+  .reto-etq { display: inline-flex; align-self: flex-start; gap: 6px; align-items: center; font-size: 12px; font-weight: 700; letter-spacing: .4px; text-transform: uppercase; color: #fff; background: #c2500f; padding: 3px 10px; border-radius: 99px; }
+  .reto-dest { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); padding: 0; overflow: hidden; }
+  .reto-dest.sin-img { grid-template-columns: 1fr; }
+  .reto-dest .foto { background: var(--primario-claro); display: flex; align-items: center; }
+  .reto-dest .foto img { width: 100%; height: auto; display: block; }
+  .reto-dest .cuerpo { padding: 20px 22px; display: flex; flex-direction: column; }
+  .reto-dest h3 { font-size: 24px; margin: 10px 0 4px; color: var(--azul); }
+  .reto-fecha { color: var(--suave); font-size: 13px; margin-bottom: 10px; }
+  .texto-libre { white-space: pre-line; overflow-wrap: anywhere; }
+  .texto-libre a { color: var(--azul); }
+  .gest { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 14px; padding-top: 12px; border-top: 1px dashed var(--linea); }
+  .retos-ant { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 14px; }
+  .reto-mini { padding: 0; overflow: hidden; margin: 0; cursor: pointer; font: inherit; color: inherit; text-align: left; display: block; width: 100%; }
+  .reto-mini:hover { border-color: var(--azul); }
+  .reto-mini .img { aspect-ratio: 16 / 9; background: var(--primario-claro); color: var(--azul); display: flex; align-items: center; justify-content: center; position: relative; overflow: hidden; }
+  .reto-mini .img svg { width: 40px; height: 40px; opacity: .6; }
+  .reto-mini .img img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+  .reto-mini .c { display: block; padding: 12px 14px; }
+  .reto-etq svg { width: 14px; height: 14px; flex: none; }
+  .reto-mini b { display: block; }
+  .reto-mini p { margin: 6px 0 0; font-size: 13px; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+  .anuncio { display: flex; gap: 14px; align-items: flex-start; }
+  .anuncio .ico-a { width: 42px; height: 42px; border-radius: 10px; background: var(--primario-claro); color: var(--azul); display: flex; align-items: center; justify-content: center; flex: none; }
+  .anuncio .ico-a svg { width: 22px; height: 22px; }
+  .anuncio.fijado { border-left: 5px solid #ee712a; }
+  .anuncio.fijado .ico-a { background: var(--aviso-claro); color: #d35a15; }
+  .anuncio.apagado { opacity: .65; }
+  .anuncio h4 { margin: 0 0 2px; font-size: 16px; }
+  .anuncio .cuerpo-a { flex: 1; min-width: 0; }
+  .anuncio img.foto-a { display: block; max-width: 100%; max-height: 380px; border-radius: 8px; margin-top: 10px; }
+  .cabsec { display: flex; justify-content: space-between; align-items: center; gap: 10px; flex-wrap: wrap; }
+  .casilla { display: flex; gap: 8px; align-items: flex-start; background: var(--aviso-claro); color: var(--texto); padding: 10px 12px; border-radius: 8px; margin-top: 10px; font-size: 14px; cursor: pointer; }
+  .casilla input { margin-top: 3px; }
+  .vista-img { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 8px; }
+  .vista-img figure { margin: 0; }
+  .vista-img figcaption { font-size: 12px; color: var(--suave); margin-bottom: 4px; }
+  .vista-img .marco { border: 1px solid var(--linea); border-radius: 8px; overflow: hidden; background: var(--primario-claro); }
+  .vista-img .marco.recorte { aspect-ratio: 1 / 1; position: relative; }
+  .vista-img .marco.recorte img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+  .vista-img .marco img { display: block; width: 100%; height: auto; }
+  @media (max-width: 700px) {
+    .hoy { grid-template-columns: 1fr; }
+    .hoy-reto { flex-direction: column; }
+    .hoy-reto .foto { flex: none; min-height: 0; aspect-ratio: 16 / 9; }
+    .reto-dest { grid-template-columns: 1fr; }
+  }
 </style>
   <!-- Barra «Volver al portal»: solo sale si se llega desde el portal del profesorado -->
   <script src="https://claustro-utilidades.vercel.app/barra.js" defer></script>
@@ -490,6 +558,7 @@
       <ul>
         <li><b>Catálogo:</b> buscar libros y ver si están disponibles.</li>
         <li><b>Ficha de cada libro:</b> también se abre escaneando su código QR.</li>
+        <li><b>Retos y tablón:</b> el reto de lectura del mes y los anuncios de la biblioteca.</li>
         <li><b>Ayuda:</b> cómo reservar y preguntas frecuentes.</li>
       </ul>
     </details>
@@ -505,6 +574,7 @@
       <ul>
         <li><b>Préstamos:</b> prestar, devolver y ver lo que está en préstamo.</li>
         <li><b>Catálogo:</b> dar de alta y editar libros, etiquetas y tejuelos con QR.</li>
+        <li><b>Retos y tablón:</b> publicar el reto del mes y los anuncios, con imagen opcional.</li>
         <li><b>Administración:</b> alumnado, ajustes e historial; ver la web como la ve el alumnado.</li>
       </ul>
     </details>
@@ -1038,7 +1108,8 @@ function montar(navegar) {
   $('#franja-admin').hidden = i.rol === 'gestor';
   const pest = i.rol === 'gestor'
     ? [['inicio', 'Inicio'], ['prestar', 'Prestar'], ['devolver', 'Devolver'], ['prestamos', 'En préstamo'], ['catalogo', 'Catálogo'], ['admin', 'Administración']]
-    : i.rol === 'lector' ? [['inicio', 'Inicio'], ['catalogo', 'Catálogo'], ['mis', 'Mis libros'], ['ayuda', 'Ayuda']] : [['inicio', 'Inicio'], ['catalogo', 'Catálogo'], ['ayuda', 'Ayuda']];
+    : i.rol === 'lector' ? [['inicio', 'Inicio'], ['catalogo', 'Catálogo'], ['retos', 'Retos'], ['tablon', 'Tablón'], ['mis', 'Mis libros'], ['ayuda', 'Ayuda']]
+    : [['inicio', 'Inicio'], ['catalogo', 'Catálogo'], ['retos', 'Retos'], ['tablon', 'Tablón'], ['ayuda', 'Ayuda']];
   if (i.rol === 'gestor') {
     const AZ = '#009abb', VE = '#8a9400', NA = '#ee712a', GR = '#64748B';
     const grupos = [
@@ -1048,7 +1119,8 @@ function montar(navegar) {
     ];
     $('#pestanas').innerHTML = '<button data-p="inicio" ' + on(() => ir('inicio')) + '>Inicio</button>' + grupos.map(g =>
       '<div class="menu-g" data-p="' + g[0] + '"><button aria-haspopup="true" ' + on((e, b) => { const m = b.parentNode, ab = !m.classList.contains('abierto'); cerrarMenus(); m.classList.toggle('abierto', ab); }) + '>' + g[1] + '</button>' +
-      '<div class="desplegable">' + g[2].map(x => '<button style="--c:' + x[2] + '" ' + on(() => { cerrarMenus(); x[3](); }) + '>' + ico(x[0]) + x[1] + '</button>').join('') + '</div></div>').join('') +
+      '<div class="desplegable">' + g[2].map(x => '<button style="--c:' + x[2] + '" ' + on(() => { cerrarMenus(); x[3](); }) + '>' + ico(x[0]) + x[1] + '</button>').join('') + '</div></div>').join('')
+        .replace('<div class="menu-g" data-p="g-adm"', '<button data-p="retos" ' + on(() => ir('retos')) + '>Retos</button><button data-p="tablon" ' + on(() => ir('tablon')) + '>Tablón</button><div class="menu-g" data-p="g-adm"') +
       '<button data-p="ayuda" ' + on(() => ir('ayuda')) + '>Ayuda</button>';
   } else {
     $('#pestanas').innerHTML = pest.map(p => '<button data-p="' + p[0] + '" ' + on(() => ir(p[0])) + '>' + p[1] + '</button>').join('');
@@ -1091,14 +1163,295 @@ function ir(p) {
   S.pestana = p;
   cerrarMenus();
   marcarMenu();
-  ({ inicio: vistaInicio, ayuda: vistaAyuda, prestar: vistaPrestar, devolver: vistaDevolver, prestamos: vistaPrestamos, catalogo: vistaCatalogo, mis: vistaMisLibros, admin: vistaAdmin })[p]();
+  ({ inicio: vistaInicio, ayuda: vistaAyuda, prestar: vistaPrestar, devolver: vistaDevolver, prestamos: vistaPrestamos, catalogo: vistaCatalogo, mis: vistaMisLibros, admin: vistaAdmin, retos: vistaRetos, tablon: vistaTablon })[p]();
   window.scrollTo(0, 0);
 }
+
+// ═════════════════════ Retos y tablón de anuncios (28-11-2026) ═════════════════════
+// Los publica quien gestiona la web. Los ve todo el mundo, también sin entrar.
+Object.assign(ICONOS, {
+  reto: '<path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z"/>',
+  pin: '<path d="M9 4h6l-1 6 4 4H6l4-4z"/><path d="M12 14v7"/>',
+  anuncio: '<path d="M3 11v2a1 1 0 0 0 1 1h3l6 4V6L7 10H4a1 1 0 0 0-1 1z"/><path d="M16.5 8.5a5 5 0 0 1 0 7"/><path d="M19 6a8.5 8.5 0 0 1 0 12"/>',
+  imagen: '<rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="9" cy="10" r="2"/><path d="m21 16-5-5-9 9"/>'
+});
+const MESES = ['enero', 'febrero', 'marzo', 'abril', 'mayo', 'junio', 'julio', 'agosto', 'septiembre', 'octubre', 'noviembre', 'diciembre'];
+const PARA_RETOS = ['Todo el colegio', 'Infantil', 'Primaria', 'ESO/Bachillerato'];
+function fechaLarga(s, sinAnio) {
+  const p = String(s || '').slice(0, 10).split('-');
+  if (p.length !== 3) return '';
+  return Number(p[2]) + ' de ' + MESES[Number(p[1]) - 1] + (sinAnio ? '' : ' de ' + p[0]);
+}
+function mesDe(s) { const p = String(s || '').split('-'); return p.length === 3 ? MESES[Number(p[1]) - 1] : ''; }
+function hoyTexto() { const d = new Date(); return d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0'); }
+/** Texto escrito por la biblioteca: se escapa y los enlaces se pueden pulsar. */
+function textoLibre(t) {
+  return esc(t).replace(/(https?:\/\/[^\s<]+[^\s<.,;:!?)»"'])/g, '<a href="$1" target="_blank" rel="noopener">$1</a>');
+}
+function esNuevo(a, hoy) { return a.fecha && (new Date(hoy) - new Date(a.fecha)) / 86400000 < 7; }
+
+/** Retos y anuncios. Se enseña al instante lo último guardado en el dispositivo y se actualiza por detrás. */
+function cargarTablon(forzar) {
+  const clave = 'tablon-' + (esGestor() ? 'gestion' : 'todos');
+  if (S.tablonClave !== clave) { S.tablon = null; S.tablonClave = clave; }
+  if (forzar) S.tablon = null;
+  if (S.tablon) return Promise.resolve(S.tablon);
+  if (!S.tablonPidiendo) {
+    S.tablonPidiendo = api('tablon').then(t => { if (S.tablonClave === clave) S.tablon = t; guardarLocal(clave, t); return t; });
+    S.tablonPidiendo.catch(() => {}).then(() => { S.tablonPidiendo = null; });
+  }
+  const guardado = !forzar && leerLocal(clave);
+  if (guardado) {
+    S.tablonPidiendo.then(t => {
+      if (JSON.stringify(t) === JSON.stringify(guardado)) return;
+      if (S.pestana === 'inicio') pintarHoy(); else if (S.pestana === 'retos' || S.pestana === 'tablon') ir(S.pestana);
+    }).catch(() => {});
+    return Promise.resolve(guardado);
+  }
+  return S.tablonPidiendo;
+}
+function retosVisibles(t) { return t.retos.filter(r => !r.programado); }
+/** Retos actuales: los del mismo mes que el más reciente ya publicado. */
+function retosActuales(t) {
+  const v = retosVisibles(t);
+  if (!v.length) return [];
+  const mes = v[0].fecha.slice(0, 7);
+  return v.filter(r => r.fecha.slice(0, 7) === mes);
+}
+function anunciosVisibles(t) { return t.anuncios.filter(a => !a.programado && !a.caducado); }
+
+// ───── Imágenes: se piden al motor una sola vez ─────
+const IMAGENES = {};
+function imagenUrl(id) {
+  if (!IMAGENES[id]) IMAGENES[id] = api('imagenTablon', id).then(d => 'data:' + d.tipo + ';base64,' + d.datos).catch(e => { delete IMAGENES[id]; throw e; });
+  return IMAGENES[id];
+}
+function imgTablon(id, clase) { return id ? '<img data-img="' + esc(id) + '" alt="" class="' + (clase || '') + '" hidden>' : ''; }
+function pintarImagenes(raiz) {
+  (raiz || document).querySelectorAll('img[data-img]:not([src])').forEach(img => {
+    imagenUrl(img.dataset.img).then(u => { img.src = u; img.hidden = false; }).catch(() => {});
+  });
+}
+
+// ───── Inicio: reto del mes y últimos anuncios ─────
+async function pintarHoy() {
+  let t;
+  try { t = await cargarTablon(); } catch (e) { return; }
+  const caja = $('#in-hoy');
+  if (!caja || S.pestana !== 'inicio') return;
+  const actuales = retosActuales(t), anuncios = anunciosVisibles(t).slice(0, 3);
+  if (!actuales.length && !anuncios.length) {
+    caja.innerHTML = esGestor() ? msg('info', 'Aún no hay retos ni anuncios publicados. Puedes publicarlos en <b>Retos</b> y <b>Tablón</b>.') : '';
+    return;
+  }
+  const r = actuales[0];
+  const tarjetaReto = r ? '<button class="tarjeta hoy-reto" ' + on(() => ir('retos')) + '>' +
+    (r.imagen ? '<span class="foto">' + imgTablon(r.imagen) + '</span>' : '') +
+    '<span class="c"><span class="reto-etq">' + ico('reto') + 'Reto de ' + mesDe(r.fecha) + '</span>' +
+    '<h3>' + esc(r.nombre) + '</h3><span class="peq suave">Desde el ' + fechaLarga(r.fecha, true) + ' · ' + esc(r.para) + '</span>' +
+    '<p>' + esc(r.descripcion) + '</p>' +
+    '<span class="enl">' + (actuales.length > 1 ? 'Ver los ' + actuales.length + ' retos de este mes →' : 'Ver el reto completo →') + '</span></span></button>' : '';
+  const tarjetaTablon = anuncios.length ? '<div class="tarjeta hoy-tab" ' + on(() => ir('tablon')) + '><span class="tit-tab">' + ico('pin') + 'Tablón de anuncios</span><ul>' +
+    anuncios.map(a => '<li><b>' + esc(a.titulo) + (a.fijado ? '<span class="pin">FIJADO</span>' : esNuevo(a, t.hoy) ? '<span class="etq-nuevo">NUEVO</span>' : '') + '</b>' +
+      '<span class="fch">' + fechaLarga(a.fecha, true) + '</span></li>').join('') +
+    '</ul><span class="enl">Ver todo el tablón →</span></div>' : '';
+  caja.innerHTML = '<div class="hoy' + (tarjetaReto && tarjetaTablon ? '' : ' uno') + '">' + tarjetaReto + tarjetaTablon + '</div>';
+  pintarImagenes(caja);
+}
+
+// ───── Pestaña Retos ─────
+async function vistaRetos() {
+  $('#app').innerHTML = '<div class="cargando">Cargando…</div>';
+  let t;
+  try { t = await cargarTablon(); } catch (e) { $('#app').innerHTML = msg('error', esc(textoError(e))); return; }
+  if (S.pestana !== 'retos') return;
+  const g = esGestor();
+  const actuales = retosActuales(t);
+  const anteriores = retosVisibles(t).filter(r => !actuales.includes(r));
+  const programados = g ? t.retos.filter(r => r.programado).reverse() : [];
+  const botones = r => g ? '<div class="gest"><button class="b sec peq" ' + on(() => editarReto(r)) + '>Editar</button>' +
+    '<button class="b peligro peq" ' + on((e, b) => quitarReto(r, b)) + '>Borrar</button></div>' : '';
+  $('#app').innerHTML = '<div class="cabsec"><h2>Retos de lectura</h2>' + (g ? '<button class="b" ' + on(() => editarReto(null)) + '>+ Nuevo reto</button>' : '') + '</div>' +
+    programados.map(r => '<div class="tarjeta fila"><span class="etq aviso">Programado</span><span class="crece"><b>' + esc(r.nombre) + '</b> <span class="suave peq">· se verá a partir del ' + fechaLarga(r.fecha) + '</span></span>' +
+      '<button class="b sec peq" ' + on(() => editarReto(r)) + '>Editar</button><button class="b peligro peq" ' + on((e, b) => quitarReto(r, b)) + '>Borrar</button></div>').join('') +
+    (actuales.length ? actuales.map(r => '<div class="tarjeta reto-dest' + (r.imagen ? '' : ' sin-img') + '">' +
+      (r.imagen ? '<div class="foto">' + imgTablon(r.imagen) + '</div>' : '') +
+      '<div class="cuerpo"><span class="reto-etq">' + ico('reto') + 'Reto de ' + mesDe(r.fecha) + '</span>' +
+      '<h3>' + esc(r.nombre) + '</h3><div class="reto-fecha">Desde el ' + fechaLarga(r.fecha) + ' · ' + esc(r.para) + '</div>' +
+      '<div class="texto-libre">' + textoLibre(r.descripcion) + '</div>' + botones(r) + '</div></div>').join('')
+      : '<div class="tarjeta suave">Todavía no hay ningún reto publicado.' + (g ? ' Pulsa <b>+ Nuevo reto</b> para publicar el primero.' : '') + '</div>') +
+    (anteriores.length ? '<h3>Retos anteriores</h3><div class="retos-ant">' + anteriores.map(r =>
+      '<button class="tarjeta reto-mini" ' + on(() => verReto(r)) + '><span class="img">' + (r.imagen ? imgTablon(r.imagen) : '') + ico('reto') + '</span>' +
+      '<span class="c"><b>' + esc(r.nombre) + '</b><span class="peq suave">' + mesDe(r.fecha).replace(/^./, c => c.toUpperCase()) + ' ' + r.fecha.slice(0, 4) + ' · ' + esc(r.para) + '</span>' +
+      '<p>' + esc(r.descripcion) + '</p></span></button>').join('') + '</div>' : '');
+  pintarImagenes($('#app'));
+}
+
+function verReto(r) {
+  const g = esGestor();
+  abrirVentana('<h2>' + esc(r.nombre) + '</h2><div class="reto-fecha">Desde el ' + fechaLarga(r.fecha) + ' · ' + esc(r.para) + '</div>' +
+    (r.imagen ? imgTablon(r.imagen, 'foto-a') : '') +
+    '<div class="texto-libre" style="margin-top:10px">' + textoLibre(r.descripcion) + '</div>' +
+    '<div class="acciones">' + (g ? '<button class="b sec" ' + on(() => editarReto(r)) + '>Editar</button>' : '') +
+    '<button class="b" ' + on(() => cerrarVentana()) + '>Cerrar</button></div>');
+  const img = $('#contenido img.foto-a'); if (img) img.style.cssText = 'display:block;max-width:100%;border-radius:8px;margin-top:8px';
+  pintarImagenes($('#contenido'));
+}
+
+// ───── Pestaña Tablón ─────
+async function vistaTablon() {
+  $('#app').innerHTML = '<div class="cargando">Cargando…</div>';
+  let t;
+  try { t = await cargarTablon(); } catch (e) { $('#app').innerHTML = msg('error', esc(textoError(e))); return; }
+  if (S.pestana !== 'tablon') return;
+  const g = esGestor();
+  const lista = g ? t.anuncios : anunciosVisibles(t);
+  $('#app').innerHTML = '<div class="cabsec"><h2>Tablón de anuncios</h2>' + (g ? '<button class="b" ' + on(() => editarAnuncio(null)) + '>+ Nuevo anuncio</button>' : '') + '</div>' +
+    (lista.length ? lista.map(a => '<div class="tarjeta anuncio' + (a.fijado ? ' fijado' : '') + (a.caducado || a.programado ? ' apagado' : '') + '">' +
+      '<div class="ico-a">' + ico(a.fijado ? 'pin' : 'anuncio') + '</div><div class="cuerpo-a">' +
+      '<h4>' + esc(a.titulo) + (a.fijado ? '<span class="pin">FIJADO</span>' : esNuevo(a, t.hoy) && !a.programado ? '<span class="etq-nuevo">NUEVO</span>' : '') +
+      (a.caducado ? ' <span class="etq">Ya no se ve</span>' : '') + (a.programado ? ' <span class="etq aviso">Programado</span>' : '') + '</h4>' +
+      '<div class="peq suave">' + fechaLarga(a.fecha) + (a.hasta ? ' · Visible hasta el ' + fechaLarga(a.hasta) : '') + '</div>' +
+      '<div class="texto-libre" style="margin-top:8px">' + textoLibre(a.texto) + '</div>' + imgTablon(a.imagen, 'foto-a') +
+      (g ? '<div class="gest"><button class="b sec peq" ' + on(() => editarAnuncio(a)) + '>Editar</button>' +
+        '<button class="b sec peq" ' + on((e, b) => fijarAnuncio(a, b)) + '>' + (a.fijado ? 'Quitar de fijados' : 'Fijar arriba') + '</button>' +
+        '<button class="b peligro peq" ' + on((e, b) => quitarAnuncio(a, b)) + '>Borrar</button></div>' : '') +
+      '</div></div>').join('')
+      : '<div class="tarjeta suave">No hay anuncios ahora mismo.' + (g ? ' Pulsa <b>+ Nuevo anuncio</b> para publicar uno.' : '') + '</div>');
+  pintarImagenes($('#app'));
+}
+
+// ───── Formularios (solo gestión) ─────
+/** Reduce la imagen a 1600 px como mucho y la pasa a JPG. Devuelve { datos, tipo, url }. */
+function reducirImagen(archivo) {
+  return new Promise((ok, mal) => {
+    if (!/^image\/(jpeg|png|webp)$/.test(archivo.type)) { mal(new Error('La imagen tiene que ser JPG o PNG.')); return; }
+    if (archivo.size > 20 * 1024 * 1024) { mal(new Error('La imagen pesa más de 20 MB. Elige otra.')); return; }
+    const url = URL.createObjectURL(archivo);
+    const img = new Image();
+    img.onload = () => {
+      const max = 1600, k = Math.min(1, max / Math.max(img.naturalWidth, img.naturalHeight));
+      const c = document.createElement('canvas');
+      c.width = Math.round(img.naturalWidth * k); c.height = Math.round(img.naturalHeight * k);
+      const x = c.getContext('2d'); x.fillStyle = '#fff'; x.fillRect(0, 0, c.width, c.height); x.drawImage(img, 0, 0, c.width, c.height);
+      URL.revokeObjectURL(url);
+      let q = .85, d = c.toDataURL('image/jpeg', q);
+      while (d.length > 1400000 && q > .4) { q -= .1; d = c.toDataURL('image/jpeg', q); }
+      ok({ datos: d.split(',')[1], tipo: 'image/jpeg', url: d, ancho: c.width, alto: c.height });
+    };
+    img.onerror = () => { URL.revokeObjectURL(url); mal(new Error('No se ha podido leer la imagen.')); };
+    img.src = url;
+  });
+}
+
+/** Campo de imagen común a retos y anuncios. Devuelve un objeto para leer la elección. */
+function campoImagen(actual, conRecorte) {
+  const est = { imagen: null };   // null = sin cambios; 'quitar'; { datos, tipo }
+  const html = '<label>Imagen (opcional)</label>' +
+    '<label class="zona" id="ci-zona">' + ico('imagen').replace('<svg', '<svg style="width:22px;height:22px;vertical-align:-5px;margin-right:6px"') +
+    '<span id="ci-txt">' + (actual ? 'Cambiar la imagen' : 'Pulsa para elegir una imagen (JPG o PNG)') + '</span>' +
+    '<br><span class="peq suave">Recomendado: horizontal, 1200 × 675 px o más. Se reduce sola para que cargue rápido.</span>' +
+    '<input type="file" accept="image/jpeg,image/png,image/webp" id="ci-arch" hidden></label>' +
+    '<div id="ci-vista"></div>' +
+    (actual ? '<label class="peq" style="display:flex;gap:6px;align-items:center;cursor:pointer"><input type="checkbox" id="ci-quitar"> Quitar la imagen</label>' : '') +
+    '<label class="casilla" id="ci-casilla"' + (actual ? '' : ' hidden') + '><input type="checkbox" id="ci-ok"' + (actual ? ' checked disabled' : '') + '> <span>La imagen <b>no muestra a ningún alumno o alumna reconocible sin permiso</b> de su familia para publicar su imagen. (Obligatorio para subir una imagen)</span></label>';
+  const vista = url => $('#ci-vista').innerHTML = '<div class="vista-img">' +
+    (conRecorte ? '<figure><figcaption>Así se verá en Inicio</figcaption><div class="marco recorte"><img src="' + url + '" alt=""></div></figure>' : '') +
+    '<figure' + (conRecorte ? '' : ' style="grid-column:1/-1"') + '><figcaption>' + (conRecorte ? 'Así se verá en Retos (entera)' : 'Así se verá') + '</figcaption><div class="marco"><img src="' + url + '" alt=""></div></figure></div>';
+  return {
+    html,
+    montar() {
+      if (actual) imagenUrl(actual).then(vista).catch(() => {});
+      $('#ci-arch').addEventListener('change', async e => {
+        const f = e.target.files[0]; if (!f) return;
+        try {
+          const r = await reducirImagen(f);
+          est.imagen = { datos: r.datos, tipo: r.tipo };
+          vista(r.url);
+          $('#ci-txt').textContent = f.name;
+          $('#ci-casilla').hidden = false;
+          const ok = $('#ci-ok'); ok.disabled = false; ok.checked = false;
+          if ($('#ci-quitar')) $('#ci-quitar').checked = false;
+          if (r.ancho < r.alto) aviso('Ojo: la imagen es vertical. Queda mejor una horizontal.');
+        } catch (err) { aviso(textoError(err)); }
+      });
+      const q = $('#ci-quitar');
+      if (q) q.addEventListener('change', () => { est.imagen = q.checked ? 'quitar' : null; $('#ci-vista').style.opacity = q.checked ? .3 : 1; });
+    },
+    leer() {
+      if (est.imagen && typeof est.imagen === 'object' && !$('#ci-ok').checked) throw new Error('Marca la casilla de la imagen: no puede aparecer ningún alumno o alumna reconocible sin permiso.');
+      return { imagen: est.imagen, confirma: !!(est.imagen && typeof est.imagen === 'object' && $('#ci-ok').checked) };
+    }
+  };
+}
+
+function editarReto(r) {
+  const ci = campoImagen(r && r.imagen, true);
+  abrirVentana('<h2>' + (r ? 'Editar reto' : 'Nuevo reto') + '</h2>' +
+    '<label>Nombre del reto *</label><input id="rt-nombre" maxlength="120" value="' + esc(r ? r.nombre : '') + '">' +
+    '<label>Descripción *</label><textarea id="rt-desc" style="min-height:120px">' + esc(r ? r.descripcion : '') + '</textarea>' +
+    '<div class="fila"><div class="crece"><label>Fecha de inicio *</label><input type="date" id="rt-fecha" value="' + esc(r ? r.fecha : hoyTexto()) + '"></div>' +
+    '<div class="crece"><label>Para</label><select id="rt-para">' + PARA_RETOS.map(p => '<option' + (r && r.para === p ? ' selected' : '') + '>' + p + '</option>').join('') + '</select></div></div>' +
+    ci.html +
+    '<p class="peq suave">Si la fecha es futura, el reto queda programado y no se ve hasta ese día.</p>' +
+    '<div id="rt-msg"></div><div class="acciones"><button class="b" id="rt-ok">' + (r ? 'Guardar cambios' : 'Publicar reto') + '</button><button class="b sec" ' + on(() => cerrarVentana()) + '>Cancelar</button></div>');
+  ci.montar();
+  $('#rt-ok').addEventListener('click', e => conBoton(e.target, async () => {
+    try {
+      const im = ci.leer();
+      await api('guardarReto', r ? r.id : null, { nombre: $('#rt-nombre').value, descripcion: $('#rt-desc').value, fecha: $('#rt-fecha').value, para: $('#rt-para').value, confirmaImagen: im.confirma }, im.imagen);
+      cerrarVentana(); aviso(r ? 'Reto guardado.' : 'Reto publicado.');
+      await cargarTablon(true); ir('retos');
+    } catch (err) { $('#rt-msg').innerHTML = msg('error', esc(textoError(err))); }
+  }));
+}
+
+async function quitarReto(r, btn) {
+  if (!await confirmar('Se borrará el reto «' + esc(r.nombre) + '»' + (r.imagen ? ' y su imagen' : '') + '. No se puede deshacer.', 'Borrar')) return;
+  try { await api('borrarReto', r.id); aviso('Reto borrado.'); await cargarTablon(true); ir('retos'); }
+  catch (e) { aviso(textoError(e)); }
+}
+
+function editarAnuncio(a) {
+  const ci = campoImagen(a && a.imagen, false);
+  abrirVentana('<h2>' + (a ? 'Editar anuncio' : 'Nuevo anuncio') + '</h2>' +
+    '<label>Título *</label><input id="an-titulo" maxlength="120" value="' + esc(a ? a.titulo : '') + '">' +
+    '<label>Texto *</label><textarea id="an-texto" style="min-height:120px">' + esc(a ? a.texto : '') + '</textarea>' +
+    '<div class="fila"><div class="crece"><label>Fecha del anuncio</label><input type="date" id="an-fecha" value="' + esc(a ? a.fecha : hoyTexto()) + '"></div>' +
+    '<div class="crece"><label>Visible hasta (opcional)</label><input type="date" id="an-hasta" value="' + esc(a ? a.hasta : '') + '"></div></div>' +
+    '<label class="peq" style="display:flex;gap:6px;align-items:center;cursor:pointer;margin-top:12px"><input type="checkbox" id="an-fijado"' + (a && a.fijado ? ' checked' : '') + '> <b>Fijar arriba</b> (para avisos importantes)</label>' +
+    ci.html +
+    '<p class="peq suave">Pasada la fecha de «Visible hasta», el anuncio deja de verse solo (no se borra).</p>' +
+    '<div id="an-msg"></div><div class="acciones"><button class="b" id="an-ok">' + (a ? 'Guardar cambios' : 'Publicar anuncio') + '</button><button class="b sec" ' + on(() => cerrarVentana()) + '>Cancelar</button></div>');
+  ci.montar();
+  $('#an-ok').addEventListener('click', e => conBoton(e.target, async () => {
+    try {
+      const im = ci.leer();
+      await api('guardarAnuncio', a ? a.id : null, { titulo: $('#an-titulo').value, texto: $('#an-texto').value, fecha: $('#an-fecha').value, hasta: $('#an-hasta').value, fijado: $('#an-fijado').checked, confirmaImagen: im.confirma }, im.imagen);
+      cerrarVentana(); aviso(a ? 'Anuncio guardado.' : 'Anuncio publicado.');
+      await cargarTablon(true); ir('tablon');
+    } catch (err) { $('#an-msg').innerHTML = msg('error', esc(textoError(err))); }
+  }));
+}
+
+async function fijarAnuncio(a, btn) {
+  try {
+    await conBoton(btn, () => api('guardarAnuncio', a.id, { titulo: a.titulo, texto: a.texto, fecha: a.fecha, hasta: a.hasta, fijado: !a.fijado }, null));
+    await cargarTablon(true); ir('tablon');
+  } catch (e) { aviso(textoError(e)); }
+}
+
+async function quitarAnuncio(a, btn) {
+  if (!await confirmar('Se borrará el anuncio «' + esc(a.titulo) + '»' + (a.imagen ? ' y su imagen' : '') + '. No se puede deshacer.', 'Borrar')) return;
+  try { await api('borrarAnuncio', a.id); aviso('Anuncio borrado.'); await cargarTablon(true); ir('tablon'); }
+  catch (e) { aviso(textoError(e)); }
+}
+
 
 // ═════════════════════ Panel de inicio ═════════════════════
 async function vistaInicio() {
   const i = S.info;
-  $('#app').innerHTML = '<div id="in-cifras"></div><div id="in-losas"></div>' +
+  $('#app').innerHTML = '<div id="in-cifras"></div><div id="in-hoy"></div><div id="in-losas"></div>' +
     '<div class="titulo-sec"><h3>Últimas incorporaciones</h3><button class="b sec peq" ' + on(() => { guardarPref('vista', 'estanteria'); ir('catalogo'); }) + '>Ver toda la estantería</button></div><div id="in-nov" class="cargando">Cargando…</div>';
   const AZ = '#009abb', AZO = '#007791', VE = '#8a9400', NA = '#ee712a', GR = '#64748B';
   if (i.rol === 'gestor') {
@@ -1152,6 +1505,7 @@ async function vistaInicio() {
     }
   }).catch(() => {});
   ['#ins-p', '#ins-a', '#ins-t'].forEach(s => { const e = $(s); if (e) e.parentNode.style.display = 'none'; });
+  pintarHoy();
   try {
     const cat = await cargarCatalogo();
     if (S.pestana !== 'inicio') return;
